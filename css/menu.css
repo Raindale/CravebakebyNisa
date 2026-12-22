@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
+
+
+body {
+    margin: 0;
+    font-family: 'poppins', sans-serif;
+    background-color: #FFFFFF;
+    color: #333;
+}
+
+.header {
+    position: relative;
+    top: 0;
+    width: 100%;
+    background-color: #91DDCF;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+ }
+
+.logo img {
+    height: 65px;
+    margin-right: 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-right: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.nav-links a:hover {
+    color: #717171;        
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    color: #333;
+    min-width: 950px;
+    padding: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.multi-column {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dropdown-section {
+    margin-right: 20px;
+    padding: 10px;
+}
+
+.dropdown-section h4 {
+    margin: 0;
+    color: #F67280;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-bottom: 2px solid #F67280;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.dropdown-section a {
+    color: #333;
+    padding: 8px 0;
+    display: block;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: none;
+}
+
+.dropdown-section a:hover {
+    color: #F67280;
+    background-color: transparent;
+    padding-left: 0;
+}
+
+.burger-icon {
+    font-size: 1.5em;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: white;
+}
+
+.menu-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-container h1 {
+    text-align: center;
+    color: #F67280;
+    margin-bottom: 20px;
+}
+
+.menu-container form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.menu-container form input,
+.menu-container form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.menu-container form button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #F67280;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.menu-container form button:hover {
+    background-color: #F45D68;
+}
+
+.cake-collage {
+    text-align: center;
+    margin: 50px auto;
+    padding: 20px;
+    max-width: 800px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cake-collage h2 {
+    color: #F67280;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.collage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.collage-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.collage-grid img:hover {
+    transform: scale(1.1);
+}
