@@ -40,3 +40,5 @@ the `sales` table and the `id` column in `login`.
 ![Dashboard](screenshots/08-admin-dashboard.jpg)
 ![Product management](screenshots/09-admin-products.jpg)
 ![Order management](screenshots/10-admin-orders.jpg)
+
+
